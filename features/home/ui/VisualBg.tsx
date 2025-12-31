@@ -12,7 +12,7 @@ const VisualBg = () => {
 				animate={{ scale: 1 }}
 				transition={{
 					duration: 1.5,
-					ease: 'easeInOut',
+					ease: 'easeOut',
 				}}
 			/>
 			<div className='absolute inset-0 bg-linear-to-b from-transparent to-black/60' />
